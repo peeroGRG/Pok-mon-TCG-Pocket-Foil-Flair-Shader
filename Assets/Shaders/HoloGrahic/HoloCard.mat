@@ -1,0 +1,235 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: HoloCard
+  m_Shader: {fileID: 4800000, guid: 5badc5c78acb1144da81a920c3b12377, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _FOIL1TILE_ON
+  - _FOIL2TILE_ON
+  - _FOIL3TILE_ON
+  - _FOILTILE_ON
+  - _USECHAR_ON
+  - _USERAINBOWTEX_ON
+  - _USETEXT_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: _BGDepth
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BGDepthTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BackTex:
+        m_Texture: {fileID: 2800000, guid: f37b5834f2773c1438adfa7787fa17f5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BackgroundTex:
+        m_Texture: {fileID: 2800000, guid: 320a8fb1e9222c84fa8b944f15e5b9a2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CharTex:
+        m_Texture: {fileID: 2800000, guid: ddf14452231b7f245bf91e3866bcbbfd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoilMask1:
+        m_Texture: {fileID: 2800000, guid: 268457587bef01145a0b39d4942aaa78, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoilMask2:
+        m_Texture: {fileID: 2800000, guid: 580fb71c76d590a458461e15005663ef, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoilMask3:
+        m_Texture: {fileID: 2800000, guid: ccf8365b9f85c7545b64afe01d4a922e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GlitterTex:
+        m_Texture: {fileID: 2800000, guid: 0110aecc37d78c14e81992193525b917, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HoloMask1:
+        m_Texture: {fileID: 2800000, guid: b3a26869ce2f8d84fa678c51ae596dcd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HoloMask2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HoloRamp:
+        m_Texture: {fileID: 2800000, guid: b06b88b0fcfd758449e2a561b4ec9d90, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RainbowTex:
+        m_Texture: {fileID: 2800000, guid: b06b88b0fcfd758449e2a561b4ec9d90, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextTex:
+        m_Texture: {fileID: 2800000, guid: 3ce8190865d71d94d855060a992d105d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BGBrightness: 0.8
+    - _BGDepth: 0.1
+    - _BGZoom: 1.56
+    - _BackBrightness: 3
+    - _BackContrast: 2
+    - _BackParallax: 0.2
+    - _BackSaturation: 2
+    - _BackTiltBrightness: 0.15
+    - _BackZoom: 1
+    - _CardAspect: 0.714
+    - _CharParallax: 0.03
+    - _CornerRadius: 0.02
+    - _DepthMapStrength: 0.259
+    - _FloatAmount: 0.6
+    - _FloatSpeed: 0.6
+    - _Foil1AngleRand: 0.413
+    - _Foil1AutoTilt: 1
+    - _Foil1Axis: 0
+    - _Foil1Center: -0.3
+    - _Foil1Coverage: 0.8
+    - _Foil1Density: 30
+    - _Foil1Hue: 0.12
+    - _Foil1PosRand: 0.8
+    - _Foil1Range: 1.157
+    - _Foil1Seed: 0
+    - _Foil1ShapeAngle: 0
+    - _Foil1ShapeTiltRange: 0.5
+    - _Foil1Size: 1.5
+    - _Foil1SizeRand: 1
+    - _Foil1Strength: 2
+    - _Foil1Tile: 1
+    - _Foil1TiltSpread: 0.8
+    - _Foil2AngleRand: 0.3
+    - _Foil2AutoTilt: 1
+    - _Foil2Axis: 90
+    - _Foil2Center: 0
+    - _Foil2Coverage: 0.8
+    - _Foil2Density: 30
+    - _Foil2Hue: 0.33
+    - _Foil2PosRand: 0.8
+    - _Foil2Range: 0.4
+    - _Foil2Seed: 0
+    - _Foil2ShapeAngle: 0
+    - _Foil2ShapeTiltRange: 0.5
+    - _Foil2Size: 0.7
+    - _Foil2SizeRand: 0.4
+    - _Foil2Strength: 1
+    - _Foil2Tile: 1
+    - _Foil2TiltSpread: 0.8
+    - _Foil3AngleRand: 0.3
+    - _Foil3AutoTilt: 1
+    - _Foil3Axis: 0
+    - _Foil3Center: 0.3
+    - _Foil3Coverage: 0.8
+    - _Foil3Density: 12
+    - _Foil3Hue: 0.66
+    - _Foil3PosRand: 0.8
+    - _Foil3Range: 0.4
+    - _Foil3Seed: 34
+    - _Foil3ShapeAngle: 0
+    - _Foil3ShapeTiltRange: 0.5
+    - _Foil3Size: 0.7
+    - _Foil3SizeRand: 0.4
+    - _Foil3Strength: 1
+    - _Foil3Tile: 1
+    - _Foil3TiltSpread: 0.8
+    - _FoilAngleRand: 0.606
+    - _FoilAutoTilt: 0
+    - _FoilAxis: 0
+    - _FoilCoverage: 0.8
+    - _FoilDensity: 17
+    - _FoilEdgeStrength: 0.65
+    - _FoilFade: 0.08
+    - _FoilFresnelPower: 3
+    - _FoilGloss: 20
+    - _FoilHue: 0
+    - _FoilIridescence: 0.85
+    - _FoilMicroNoise: 0.035
+    - _FoilNoOverlap: 1
+    - _FoilPosRand: 0.8
+    - _FoilRange: 0.24
+    - _FoilScratch: 0.045
+    - _FoilScratchScale: 150
+    - _FoilSeed: 0
+    - _FoilShapeAngle: 0
+    - _FoilShapeTiltRange: 0.5
+    - _FoilSize: 0.6
+    - _FoilSizeRand: 0.5
+    - _FoilSpecular: 1.04
+    - _FoilStrength: 1
+    - _FoilSwitch1: 0.25
+    - _FoilSwitch2: 0.55
+    - _FoilSwitchAngle: 10
+    - _FoilSwitchGain: 1
+    - _FoilSwitchOffset: 0
+    - _FoilTile: 1
+    - _FoilTiltSpread: 0.05
+    - _GlitterColorMix: 0.5
+    - _GlitterDensity: 20
+    - _GlitterDepth: 0.6
+    - _GlitterIntensity: 1.5
+    - _GlitterLayerBlend: 0.7
+    - _GlitterOnBG: 0.25
+    - _GlitterParallax: 0.2
+    - _GlitterRainbow: 0.3
+    - _GlitterRotate: 0
+    - _GlitterSharp: 6
+    - _GlitterSharpness: 6
+    - _GlitterSize: 0.25
+    - _GlitterSpeed: 2
+    - _GlitterSpin: 0
+    - _GlitterStrength: 4.7
+    - _GlitterTiltResponse: 1.5
+    - _HoloAngleRange: 1
+    - _HoloAngleWidth: 0.5
+    - _HoloAxisAngle: 0
+    - _HoloIntensity: 1
+    - _HoloParallax: 0.02
+    - _HoloRainbowScale: 1.5
+    - _HoloRainbowShift: 1
+    - _HoloRainbowSpeed: 0
+    - _HoloShapeCount: 4
+    - _LumaMask: 0.5
+    - _ParallaxGain: 2
+    - _RainbowSaturation: 0.8
+    - _RainbowScale: 1.98
+    - _RainbowShift: 2
+    - _RainbowStrength: 0.55
+    - _TextParallax: 0.015
+    - _TwinkleScale: 0.6
+    - _TwinkleSpeed: 2
+    - _TwinkleTilt: 8
+    - _UseChar: 1
+    - _UseDepthTex: 0
+    - _UseGlitterTex: 0
+    - _UseRainbowTex: 1
+    - _UseRamp: 0
+    - _UseText: 1
+    - _UseTilt: 0
+    m_Colors:
+    - _BGTransform: {r: 1, g: 1, b: 0, a: 0}
+    - _BackTint: {r: 1, g: 1, b: 1, a: 1}
+    - _CharTint: {r: 1, g: 1, b: 1, a: 1}
+    - _GlitterColor: {r: 1, g: 1, b: 1, a: 1}
+    - _GlitterDrift: {r: 0.02, g: 0.01, b: 0, a: 0}
+    - _TextTint: {r: 1, g: 1, b: 1, a: 1}
+    - _Tilt: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
